@@ -13,7 +13,7 @@
 
 ![Status](https://img.shields.io/badge/status-active-success)
 ![Verified](https://img.shields.io/badge/sources-verified_Dec_2026-blue)
-![License](https://img.shields.io/badge/personal-research_repo-lightgrey)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 </div>
 
@@ -91,6 +91,24 @@ TAIWAN-MS/
 │   └── raw-notes/    Unedited verification notes
 └── pdf/              Full compiled reports
 ```
+
+---
+
+## 📄 Licence
+
+This repository is licensed under the **[MIT Licence](LICENSE)** — © 2026 Aleti Vivek Reddy.
+
+Use it, fork it, adapt it for your own applications. The only condition is that
+you keep the copyright notice.
+
+Two exceptions, both set out in **[NOTICE.md](NOTICE.md)**:
+
+- [`reference/templates/jake-resume/`](reference/templates/jake-resume/) is Jake Gutierrez's template, under its own MIT licence
+- Documents **linked** from here belong to the universities and ministries that published them, and are not redistributed
+
+⚠️ **Verify before you rely on it.** Deadlines and programmes change. Everything
+here was checked against a live official page in December 2026, but you should
+confirm anything load-bearing against the official source.
 
 ---
 
