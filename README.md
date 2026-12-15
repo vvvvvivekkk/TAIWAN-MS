@@ -31,7 +31,10 @@
 | 🗓️ See every deadline in order | [**Master timeline**](application/timeline.md) |
 | ✉️ Email a professor or an office | [**Email templates**](application/email-templates.md) |
 | 💼 Work in Taiwan after (or before) the MS | [**Jobs & work permits**](jobs/README.md) |
-| 📚 See SOP / research-plan / CV examples | [**Reference library**](reference/README.md) |
+| 📚 Read real accepted SOPs, research plans and CVs | [**Verified examples**](reference/examples/README.md) |
+| 🇹🇼 Understand 自傳 / 讀書計畫 / 研究計畫 | [**What Taiwan asks for**](reference/examples/taiwan-specific.md) |
+| 📝 Start writing from a blank structure | [**Templates**](reference/templates/README.md) |
+| ✍️ Start from a draft with my background in it | [**My drafts**](reference/drafts/README.md) |
 | 📄 Read the full PDF reports | [**PDF folder**](pdf/) |
 
 ---
@@ -81,7 +84,11 @@ TAIWAN-MS/
 ├── scholarships/     MOE · ICDF · MOFA · Huayu · university awards
 ├── application/      Documents, timeline, email templates
 ├── jobs/             Work-permit rules, TSMC, Micron, internships
-├── reference/        SOP / research plan / CV guides + raw research notes
+├── reference/        Writing guides, verified examples, templates, drafts
+│   ├── examples/     37 approved proposals, 10 annotated SOPs, Taiwan requirements
+│   ├── templates/    Blank skeletons + MIT-licensed resume template
+│   ├── drafts/       Pre-filled with my background, ready to edit
+│   └── raw-notes/    Unedited verification notes
 └── pdf/              Full compiled reports
 ```
 
@@ -93,6 +100,6 @@ Every professor, program and deadline was checked against a **live official page
 
 <div align="center">
 
-**[Universities](universities/README.md) · [Professors](professors/README.md) · [INTENSE](intense/README.md) · [Scholarships](scholarships/README.md) · [Application](application/README.md) · [Jobs](jobs/README.md) · [Reference](reference/README.md)**
+**[Universities](universities/README.md) · [Professors](professors/README.md) · [INTENSE](intense/README.md) · [Scholarships](scholarships/README.md) · [Application](application/README.md) · [Jobs](jobs/README.md) · [Reference](reference/README.md) · [Examples](reference/examples/README.md) · [Templates](reference/templates/README.md) · [Drafts](reference/drafts/README.md)**
 
 </div>
