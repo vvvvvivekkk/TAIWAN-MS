@@ -33,6 +33,7 @@
 | 💼 Work in Taiwan after (or before) the MS | [**Jobs & work permits**](jobs/README.md) |
 | 📚 See SOP / research-plan / CV examples | [**Reference library**](reference/README.md) |
 | 📄 Read the full PDF reports | [**PDF folder**](pdf/) |
+| 🤖 Use my career agent (CV, emails, ORCID/arXiv, opportunities) | [**agent/**](agent/SKILL.md) · [what professors expect](agent/professor-expectations.md) |
 
 ---
 
@@ -82,7 +83,8 @@ TAIWAN-MS/
 ├── application/      Documents, timeline, email templates
 ├── jobs/             Work-permit rules, TSMC, Micron, internships
 ├── reference/        SOP / research plan / CV guides + raw research notes
-└── pdf/              Full compiled reports
+├── pdf/              Full compiled reports
+└── agent/            Career agent: profile, CV builder, trackers, ORCID/arXiv
 ```
 
 ---

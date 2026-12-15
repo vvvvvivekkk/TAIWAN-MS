@@ -1,0 +1,117 @@
+\documentclass[10.5pt]{article}
+\usepackage[a4paper,margin=1.7cm,top=1.5cm]{geometry}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage[hidelinks]{hyperref}
+\definecolor{sec}{HTML}{3C5A80}
+\definecolor{lnk}{HTML}{3C5A80}
+\pagestyle{plain}
+\setlength{\parindent}{0pt}
+\titleformat{\section}{\large\color{sec}}{}{0pt}{}[\vspace{-0.6em}\textcolor{black!60}{\rule{\linewidth}{0.4pt}}]
+\titlespacing*{\section}{0pt}{9pt}{4pt}
+\setlist[itemize]{leftmargin=1.1em,itemsep=1pt,topsep=1pt,parsep=0pt,label=\textbullet}
+\newcommand{\role}[3]{\textbf{#1}\hfill #3\\\textit{#2}\par}
+\newcommand{\proj}[2]{\vspace{4pt}\textbf{#1}\hfill #2\par}
+\newcommand{\lk}[1]{\textcolor{lnk}{\small #1}}
+\begin{document}
+
+{\fontsize{26}{30}\selectfont Aleti Vivek Reddy}\par\vspace{6pt}
+\begin{tabular}{@{}l@{\hspace{1.2em}}l@{}}
+\textbf{Phone} & +91 9346375528\\
+\textbf{Email} & \lk{\href{mailto:vivekreddy01037@gmail.com}{vivekreddy01037@gmail.com}}\\
+\textbf{LinkedIn} & \lk{\href{https://linkedin.com/in/vivekreddyaleti}{linkedin.com/in/vivekreddyaleti}}\\
+\textbf{GitHub} & \lk{\href{https://github.com/vvvvvivekkk}{github.com/vvvvvivekkk}} \quad \textbf{ORCID} \lk{0009-0005-0364-6506}\\
+\textbf{Location} & Taiwan / India\\
+\end{tabular}
+
+\section*{Professional summary}
+AI engineer and final-year B.Tech student in Artificial Intelligence, currently on exchange at National Chung Cheng University. My work spans drone perception and computer vision, large language model (LLM) systems and embedded hardware: from synthetic-data pipelines that train YOLO detectors for agricultural and delivery drones, to programming DJI Tello drones and building retrieval-augmented LLM systems that reduce hallucinations. I aim to pursue a master's degree in Taiwan focused on intelligent UAVs and AI for autonomous systems.
+
+\section*{Drone and computer vision projects}
+\proj{Synthetic-data drone perception (B.Tech final-year project)}{Dec 2026--Present}
+\begin{itemize}
+\item Building a procedural synthetic-data generator in Blender that creates labelled aerial scenes for training YOLO drone-perception models, extending CropCraft (arXiv 2511.02417) to Indian crops and cities.
+\item \textit{agri-sync} (current focus): rice paddy and weed detection from aerial views, so drones can spot weeds early without costly manual labelling. \lk{github.com/vvvvvivekkk/agri-sync}
+\item \textit{DRONE-MAP}: procedurally generated Indian urban scenes for safe landing-zone detection by delivery drones, using the same pipeline. \lk{github.com/vvvvvivekkk/DRONE-MAP}
+\item Team of three with N.~Akshith Sai and K.~Uday, guided by Asst.~Prof.~S.~Ravi Kumar.
+\end{itemize}
+
+\proj{UAV programming and vision, Introduction to UAV Systems (CCU)}{Sep 2026--Jan 2027}
+\begin{itemize}
+\item Programmed DJI Tello drones in Python (djitellopy), including keyboard flight control. \lk{github.com/vvvvvivekkk/UAV}
+\item Trained a custom YOLO detector and evaluated it on held-out test images with bounding boxes, classes and confidence scores.
+\item Preparing a live-camera flight task: fly the Tello by its video feed and identify which teammate stands in a target zone.
+\end{itemize}
+
+\proj{Onboard aerial crop, weed and pest detection}{Oct 2026--Present}
+\begin{itemize}
+\item Developing a YOLO-based detector designed to run onboard low-cost drones, so a drone can find weeds and pests in the field without a cloud connection.
+\item Planned as my master's research direction in vision-based drone autonomy.
+\end{itemize}
+
+\section*{Engineering experience}
+\role{Founding Team, Backend and ML}{SciChem AI Technologies (Chemora)}{Nov 2026--Present}
+\begin{itemize}
+\item Building an offline pipeline that extracts molecules and reactions from research-paper PDFs (MolScribe, RxnScribe, RDKit) and loads them into an editable chemistry canvas, with a confidence score per result.
+\end{itemize}
+\vspace{3pt}
+\role{AI Engineer}{minto.ai}{May 2026--Jul 2026}
+
+\section*{Education}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{3.4cm}@{}}
+\hline
+\textbf{Program} & \textbf{Institution} & \textbf{Period and result}\\
+\hline
+Exchange student, Computer Science and Information Engineering & National Chung Cheng University, Taiwan & Sep 2026--Jan 2027\\
+B.Tech., Artificial Intelligence & Anurag University, Hyderabad, India & 2023--2027 (expected)\newline CGPA 8.2/10\\
+\hline
+\end{tabularx}
+
+\newpage
+\section*{LLM and retrieval research}
+\proj{Reducing Hallucinations in Legal AI: RAG with a Gated Verification Chain}{Paper in preparation}
+\begin{itemize}
+\item Co-author with N.~Akshith Sai and K.~Uday, guided by Asst.~Prof.~S.~Ravi Kumar (Anurag University). Responsible for literature survey, dataset collection and knowledge-base integration.
+\item System uses summary-augmented chunking, hybrid retrieval and a six-stage verification chain to cut unsupported answers. \lk{github.com/vvvvvivekkk/legal-ai-prog}
+\end{itemize}
+\proj{Hybrid Retrieval Lab}{}
+\begin{itemize}
+\item Combined BM25 keyword search with dense vector search, fused with RRF and re-ranked by a cross-encoder, benchmarked on BEIR/SciFact. \lk{github.com/vvvvvivekkk/hybrid-retrieval-lab}
+\end{itemize}
+\proj{Trajectory Eval CI Gate}{}
+\begin{itemize}
+\item Grades the step-by-step tool path of an AI agent against known-good paths and blocks code changes that make it worse. \lk{github.com/vvvvvivekkk/Trajectory-Eval-CI-Gate}
+\end{itemize}
+
+\section*{Embedded and agent projects}
+\proj{Dynamic Wi-Fi Credential Management System (B.Tech mini project)}{2025--2026}
+\begin{itemize}
+\item Built a Raspberry Pi 4 hotspot that changes its Wi-Fi password every 2 minutes and shows an auto-refreshing QR code for users to connect.
+\item Stack: hostapd, dnsmasq, Python and systemd, in a self-built enclosure with a display.
+\end{itemize}
+\proj{Voice Agent}{}
+\begin{itemize}
+\item Speech-in, speech-out assistant that switches between Claude, OpenAI and Gemini models with one setting. \lk{github.com/vvvvvivekkk/voice--agent}
+\end{itemize}
+
+\section*{Skills}
+\begin{tabular}{@{}l@{\hspace{1.5em}}l@{}}
+\textbf{Programming} & Python, JavaScript\\
+\textbf{Vision and drones} & YOLO, OpenCV, djitellopy (DJI Tello), Blender synthetic data\\
+\textbf{AI/ML} & PyTorch, RAG, hybrid retrieval, LLM evaluation, AI agents\\
+\textbf{Embedded} & Raspberry Pi, Linux\\
+\textbf{Tools} & Git/GitHub, Streamlit, Hugging Face, Google Colab\\
+\end{tabular}
+
+\section*{Achievements}
+\begin{itemize}
+\item Top 10 in 3 university hackathons.
+\end{itemize}
+
+\end{document}
